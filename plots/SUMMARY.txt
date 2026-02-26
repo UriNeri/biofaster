@@ -1,0 +1,112 @@
+FASTQ Parser Benchmark Summary
+==============================
+Date: Thu Feb 26 03:30:57 PST 2026
+Host: n0015.dori0
+
+Test Configuration:
+  Test sizes benchmarked: 0.001m 0.1m 1m 3m 5m 10m 20m 30m
+  Warmup runs: 1
+  Benchmark runs: 1
+
+File sizes:
+  0.001m:
+    Raw:      342K
+    Gzipped:  159K
+    Bgzipped: 158K
+  0.1m:
+    Raw:      68M
+    Gzipped:  11M
+    Bgzipped: 12M
+  1m:
+    Raw:      674M
+    Gzipped:  106M
+    Bgzipped: 113M
+  3m:
+    Raw:      1012M
+    Gzipped:  465M
+    Bgzipped: 463M
+  5m:
+    Raw:      1.7G
+    Gzipped:  775M
+    Bgzipped: 771M
+  10m:
+    Raw:      6.6G
+    Gzipped:  1.1G
+    Bgzipped: 1.1G
+  20m:
+    Raw:      6.6G
+    Gzipped:  3.1G
+    Bgzipped: 2.2G
+  30m:
+    Raw:      20G
+    Gzipped:  3.7G
+    Bgzipped: 3.9G
+
+Benchmarks performed per size:
+  - Hot (raw FASTQ)
+  - Hot (gzipped FASTQ)
+  - Hot (bgzipped FASTQ)
+  - Cold (raw FASTQ) - run from disk (no warmup)
+  - Cold (gzipped FASTQ) - run from disk (no warmup)
+  - Cold (bgzipped FASTQ) - run from disk (no warmup)
+
+Result directories:
+  benchmark_results/benchmark_20260225_213015
+  benchmark_results/benchmark_20260225_213015/0.001m
+  benchmark_results/benchmark_20260225_213015/0.001m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/0.001m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/0.001m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/0.001m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/0.001m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/0.001m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/0.1m
+  benchmark_results/benchmark_20260225_213015/0.1m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/0.1m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/0.1m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/0.1m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/0.1m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/0.1m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/10m
+  benchmark_results/benchmark_20260225_213015/10m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/10m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/10m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/10m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/10m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/10m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/1m
+  benchmark_results/benchmark_20260225_213015/1m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/1m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/1m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/1m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/1m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/1m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/20m
+  benchmark_results/benchmark_20260225_213015/20m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/20m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/20m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/20m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/20m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/20m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/30m
+  benchmark_results/benchmark_20260225_213015/30m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/30m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/30m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/30m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/30m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/30m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/3m
+  benchmark_results/benchmark_20260225_213015/3m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/3m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/3m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/3m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/3m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/3m/hot_raw_outputs
+  benchmark_results/benchmark_20260225_213015/5m
+  benchmark_results/benchmark_20260225_213015/5m/cold_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/5m/cold_gz_outputs
+  benchmark_results/benchmark_20260225_213015/5m/cold_raw_outputs
+  benchmark_results/benchmark_20260225_213015/5m/hot_bgz_outputs
+  benchmark_results/benchmark_20260225_213015/5m/hot_gz_outputs
+  benchmark_results/benchmark_20260225_213015/5m/hot_raw_outputs
+
+Total result files: 842

@@ -1,0 +1,153 @@
+<html lang="en">
+   <head>
+       <meta charset="UTF-8">
+       <style> html, body { margin: 0; padding: 0; } </style>
+       <script type="text/javascript" data-lets-plot-script="library" src="https://cdn.jsdelivr.net/gh/JetBrains/lets-plot@v4.8.2/js-package/distr/lets-plot.min.js"></script>
+   </head>
+   <body>
+          <div id="GSzzQV" ></div>
+   <script type="text/javascript" data-lets-plot-script="plot">
+   
+   (function() {
+   // ----------
+   
+   const forceImmediateRender = false;
+   const responsive = false;
+   
+   let sizing = {
+       width_mode: "MIN",
+       height_mode: "SCALED",
+       width: null, 
+       height: null 
+   };
+   
+   const preferredWidth = document.body.dataset.letsPlotPreferredWidth;
+   if (preferredWidth !== undefined) {
+       sizing = {
+           width_mode: 'FIXED',
+           height_mode: 'SCALED',
+           width: parseFloat(preferredWidth)
+       };
+   }
+   
+   const containerDiv = document.getElementById("GSzzQV");
+   let fig = null;
+   
+   function renderPlot() {
+       if (fig === null) {
+           const plotSpec = {
+"data":{
+"tool":["biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase","biofast-py2-rfq","paraseq-filt_pyMT2c","paraseq-filtMT2","needletail-rust","biofast-py3-mappy","biofast-py7-pysam","helicaseMT","biofast-py1-4l","biofast-py6-pyfx","paraseq-filt_py","paraseq-filt","fastqscan","needletail-python","fastqscanMT2c","helicase"],
+"size_value":[0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,10.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,20.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,30.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,3.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0,5.0],
+"mean":[0.08428941796,0.08789994796,0.011168962626666668,0.01070674896,0.13926125429333336,0.26230445329333335,0.010668871293333335,0.08115787329333334,0.21711699829333334,0.17927274762666667,0.01008654762666667,0.18761705729333333,0.06638322229333332,0.1886119336266667,0.009010874960000002,0.5703857666866669,0.2067663816866667,0.11550192002,0.10544270435333335,0.41361476235333333,0.58558492302,0.07584503635333334,0.49705354502,0.3547689713533333,0.1878185286866667,0.11052554401999999,0.40055874902,0.2957508033533333,0.39014326202000005,0.07870962868666669,47.68320042292,9.693835381253335,9.633262311253334,9.622919947253335,26.804998255253334,30.75736251092,6.6896934759199995,41.27805627425334,21.295576523253334,10.062426526253333,10.099233217586667,10.512169049919999,20.192659118253335,7.439566367253332,6.552471985586666,4.84122741474,1.0827594250733332,1.0339680340733335,0.9678778824066666,2.80023520174,3.304583486406667,0.6704161530733334,4.08307899374,2.258775415073334,1.1086436557400001,1.0261742524066666,1.4018727800733333,2.0842561780733337,1.0536326227400001,0.6732341900733334,95.45558291020001,19.276305029533333,19.30782686986667,19.5045027022,53.7100898232,62.24053479653333,13.190092523533332,79.77247982386666,42.2889275632,19.943919303533335,20.305536458866666,21.442238585200002,41.3492953832,13.963997644866666,13.098618044533334,144.29009901382665,28.809427981826662,28.91257378816,28.957672708160004,81.65832031282667,93.64009467482667,19.906759469493334,119.02629305116,64.34136338849333,29.95849605516,30.394490931160004,31.552687329160005,60.63139962316,20.413621783826667,19.62336549849333,8.933658447800001,3.255609365466667,3.1537374058,3.114366348466667,6.001476856800001,6.720898468466667,2.4193012321333334,7.7603543898,5.211443410466667,3.2463047958,3.1757739771333333,3.449918591133334,4.7040744408,2.3058494001333334,2.4027976924666667,14.81388274035333,5.25959133302,5.183847449353333,5.182485774353332,9.939324242686666,10.700023612686666,4.01680507502,12.98695553002,8.454197564686666,5.32395914802,5.365931472020001,5.44536560602,7.826002611686667,3.6765456726866668,3.9991066086866667]
+},
+"mapping":{
+"x":"size_value",
+"y":"mean",
+"color":"tool",
+"shape":"tool"
+},
+"data_meta":{
+"series_annotations":[{
+"type":"str",
+"column":"tool"
+},{
+"type":"str",
+"column":"size"
+},{
+"type":"float",
+"column":"size_value"
+},{
+"type":"float",
+"column":"mean"
+}]
+},
+"ggtitle":{
+"text":"Performance Scaling: Cold Cache, BGZipped"
+},
+"guides":{
+"x":{
+"title":"Test Size (Million Reads)"
+},
+"y":{
+"title":"Time (s)"
+}
+},
+"ggsize":{
+"width":1000.0,
+"height":620.0
+},
+"kind":"plot",
+"scales":[{
+"aesthetic":"color",
+"breaks":["biofast-py1-4l","biofast-py2-rfq","biofast-py3-mappy","biofast-py6-pyfx","biofast-py7-pysam","fastqscan","fastqscanMT2c","helicase","helicaseMT","needletail-python","needletail-rust","paraseq-filt","paraseq-filtMT2","paraseq-filt_py","paraseq-filt_pyMT2c"],
+"values":["#1f77b4","#ff7f0e","#2ca02c","#d62728","#9467bd","#8c564b","#e377c2","#7f7f7f","#bcbd22","#17becf","#264653","#2a9d8f","#e9c46a","#f4a261","#e76f51"]
+},{
+"aesthetic":"shape",
+"breaks":["biofast-py1-4l","biofast-py2-rfq","biofast-py3-mappy","biofast-py6-pyfx","biofast-py7-pysam","fastqscan","fastqscanMT2c","helicase","helicaseMT","needletail-python","needletail-rust","paraseq-filt","paraseq-filtMT2","paraseq-filt_py","paraseq-filt_pyMT2c"],
+"values":[0.0,1.0,2.0,3.0,4.0,5.0,15.0,16.0,17.0,18.0,8.0,9.0,10.0,11.0,12.0]
+}],
+"layers":[{
+"geom":"line",
+"mapping":{
+},
+"data_meta":{
+},
+"data":{
+}
+},{
+"geom":"point",
+"mapping":{
+},
+"data_meta":{
+},
+"size":3.0,
+"data":{
+}
+}],
+"metainfo_list":[],
+"spec_id":"16"
+};
+           fig = LetsPlot.buildPlotFromProcessedSpecs(plotSpec, containerDiv, sizing);
+       } else {
+           fig.updateView({});
+       }
+   }
+   
+   const renderImmediately = 
+       forceImmediateRender || (
+           sizing.width_mode === 'FIXED' && 
+           (sizing.height_mode === 'FIXED' || sizing.height_mode === 'SCALED')
+       );
+   
+   if (renderImmediately) {
+       renderPlot();
+   }
+   
+   if (!renderImmediately || responsive) {
+       // Set up observer for initial sizing or continuous monitoring
+       var observer = new ResizeObserver(function(entries) {
+           for (let entry of entries) {
+               if (entry.contentBoxSize && 
+                   entry.contentBoxSize[0].inlineSize > 0) {
+                   if (!responsive && observer) {
+                       observer.disconnect();
+                       observer = null;
+                   }
+                   renderPlot();
+                   if (!responsive) {
+                       break;
+                   }
+               }
+           }
+       });
+       
+       observer.observe(containerDiv);
+   }
+   
+   // ----------
+   })();
+   
+   </script>
+   </body>
+</html>

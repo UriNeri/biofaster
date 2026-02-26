@@ -1,0 +1,62 @@
+{
+  "biofast-py1-4l": {
+    "color": "#1f77b4",
+    "shape": 0
+  },
+  "biofast-py2-rfq": {
+    "color": "#ff7f0e",
+    "shape": 1
+  },
+  "biofast-py3-mappy": {
+    "color": "#2ca02c",
+    "shape": 2
+  },
+  "biofast-py6-pyfx": {
+    "color": "#d62728",
+    "shape": 3
+  },
+  "biofast-py7-pysam": {
+    "color": "#9467bd",
+    "shape": 4
+  },
+  "fastqscan": {
+    "color": "#8c564b",
+    "shape": 5
+  },
+  "fastqscanMT2c": {
+    "color": "#e377c2",
+    "shape": 15
+  },
+  "helicase": {
+    "color": "#7f7f7f",
+    "shape": 16
+  },
+  "helicaseMT": {
+    "color": "#bcbd22",
+    "shape": 17
+  },
+  "needletail-python": {
+    "color": "#17becf",
+    "shape": 18
+  },
+  "needletail-rust": {
+    "color": "#264653",
+    "shape": 8
+  },
+  "paraseq-filt": {
+    "color": "#2a9d8f",
+    "shape": 9
+  },
+  "paraseq-filtMT2": {
+    "color": "#e9c46a",
+    "shape": 10
+  },
+  "paraseq-filt_py": {
+    "color": "#f4a261",
+    "shape": 11
+  },
+  "paraseq-filt_pyMT2c": {
+    "color": "#e76f51",
+    "shape": 12
+  }
+}
